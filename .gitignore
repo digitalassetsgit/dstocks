@@ -1,0 +1,44 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# next.js / build output
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# env files
+.env
+.env*.local
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# local backups
+backup-*/
+
+# tool / editor folders
+.cloud-attachments/
+.freebuff/
+.vercel
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.pem
+coverage/
+
+# Environment files: real values stay local, the example is shared
+.env.local
+.env.development.local
+.env.production.local
+!.env.example
